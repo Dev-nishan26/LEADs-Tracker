@@ -1,0 +1,165 @@
+body{
+    background-color: rgb(32, 55, 74);
+    padding: 20px 24px;
+    color: white;
+    min-width: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.header .logo{
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+
+.header h1{
+    font-size: 18px;
+    margin: 0;
+    color: aquamarine;
+    letter-spacing: 0.5px;
+}
+
+#inputbt{
+    margin-bottom: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid rgb(53, 154, 120);
+    border-radius: 5px;
+    height: 30px;
+    padding: 8px 10px;
+    background-color: rgb(24, 42, 57);
+    color: white;
+    outline: none;
+}
+
+#inputbt:focus{
+    border-color: aquamarine;
+}
+
+.row{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.bottom-row{
+    justify-content: space-between;
+    align-items: center;
+}
+
+#button, #buttondl, #button2{
+    height: 32px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: rgb(53, 184, 143);
+    color: rgb(15, 30, 25);
+    font-weight: 600;
+    transition: transform 0.14s, box-shadow 0.14s;
+}
+
+#buttondl{
+    color: white;
+    background-color: rgb(235, 73, 73);
+}
+
+#buttondl:hover{
+    background-color: rgb(255, 0, 0);
+    box-shadow: 3px 3px 3px black;
+}
+
+#buttondl:disabled{
+    background-color: rgb(120, 80, 80);
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+#button:hover, #button2:hover{
+    box-shadow: 3px 3px 3px black;
+    background-color: aquamarine;
+}
+
+#button:active, #button2:active{
+    transform: scale(1.03);
+    box-shadow: 3px 3px 3px black;
+    background-color: aquamarine;
+}
+
+.select-all{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: aquamarine;
+    cursor: pointer;
+}
+
+ul{
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+li{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+    padding: 6px 8px;
+    background-color: rgba(255,255,255,0.05);
+    border-radius: 4px;
+}
+
+li input[type="checkbox"]{
+    flex-shrink: 0;
+    accent-color: rgb(53, 184, 143);
+    cursor: pointer;
+}
+
+.link-info{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.link-info a{
+    color: aquamarine;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 300px;
+}
+
+.link-info a:hover{
+    text-decoration: underline;
+}
+
+.link-info small{
+    color: rgba(255,255,255,0.5);
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 300px;
+}
+
+.empty-msg{
+    color: rgba(255,255,255,0.4);
+    font-size: 13px;
+    text-align: center;
+    margin-top: 10px;
+}

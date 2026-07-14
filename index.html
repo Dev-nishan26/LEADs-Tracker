@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Leads Tracker</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="header">
+    <img src="logo.png" alt="logo" class="logo">
+    <h1>Leads Tracker</h1>
+  </div>
+
+  <input type="text" id="inputbt" placeholder="Paste a link..."> <br>
+
+  <div class="row">
+    <button id="button">Save Input</button>
+    <button id="button2">Save Tab</button>
+  </div>
+
+  <ul id="ul"></ul>
+
+  <div class="row bottom-row" id="bottomRow" style="display:none;">
+    <label class="select-all">
+      <input type="checkbox" id="selectAll"> Select all
+    </label>
+    <button id="buttondl">Delete Selected</button>
+  </div>
+
+  <p id="emptyMsg" class="empty-msg">No links saved yet.</p>
+
+  <script src="index.js"></script>
+</body>
+</html>
