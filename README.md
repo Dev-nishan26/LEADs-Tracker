@@ -1,0 +1,3 @@
+Here is a screenshot of it containing multiple links. Organizing them and giving them the website's name ...
+It can be deleted by simply selecting them..
+<img width="920" height="920" alt="image" src="https://github.com/user-attachments/assets/fec19ca4-2a43-43e1-924e-5271981830d8" />
